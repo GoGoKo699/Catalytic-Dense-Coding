@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Explain why a requirement to preserve a purification changes the problem.
 
+**Application.** Compare successive residual stocks as channels on entangled inputs. Use repetition to test how much entanglement can be generated before the return error accumulates. [Check the argument](../science/mixed-catalyst.md).
+
 [Return to the result](../README.md)
+
+## Returning a mixed catalyst after weak gates
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 3 and 6. Compare successive residual stocks as channels on entangled inputs. Use repetition to test how much entanglement can be generated before the return error accumulates. Then follow the [joint argument](../science/mixed-catalyst.md).

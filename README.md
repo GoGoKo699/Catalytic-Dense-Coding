@@ -16,7 +16,7 @@ Run `python3 verification/check.py` with NumPy to test the dense-coding alphabet
 
 ## Returning a mixed catalyst after weak gates
 
-A layer of n remote ZZ rotations of angle 1/n needs and suffices with a mixed catalyst whose log dimension is of order 1/ε. The bound charges the joint return with the output and its reference.
+A layer of n remote ZZ rotations of angle 1/n has optimal mixed catalyst log dimension of order 1/ε. The bound charges the joint return with the output and its reference.
 
 [Derivation](science/mixed-catalyst.md) · [Weak-Ising-Gate-Cost](https://github.com/GoGoKo699/Weak-Ising-Gate-Cost)
 

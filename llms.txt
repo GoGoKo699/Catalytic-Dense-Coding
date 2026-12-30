@@ -1,0 +1,10 @@
+# How much does an exact dense-coded message disturb its catalyst?
+
+> Exact transmission of k² labels on one k-level wire has optimal catalyst disturbance asymptotic to 1/logₖ D at fixed k, with a separate 1/m staircase when k grows and kᵐ ≤ D ≪ kᵐ⁺¹.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How does dimension limit a repeatable message?
+- [Learning route](learning/README.md) — Which state must the receiver return?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)

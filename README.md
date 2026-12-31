@@ -20,6 +20,12 @@ A layer of n remote ZZ rotations of angle 1/n has optimal mixed catalyst log dim
 
 [Derivation](science/mixed-catalyst.md) · [Weak-Ising-Gate-Cost](https://github.com/GoGoKo699/Weak-Ising-Gate-Cost)
 
+## Returning the correlations with a reference
+
+For exact k²-message dense coding at fixed k, the least worst-message infidelity to a purification of the catalyst is asymptotic to π²/log_k² D, attainable with a pure catalyst.
+
+[Proof and scope](science/purified-return.md) · [Reproduce the calculation](verification/README.md#purified-return)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

@@ -8,3 +8,8 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## Returning the correlations with a reference
+
+- [Argument and assumptions](science/purified-return.md) — For exact k²-message dense coding at fixed k, the least worst-message infidelity to a purification of the catalyst is asymptotic to π²/log_k² D, attainable with a pure catalyst.
+- [Finite example](verification/check_purified_return.py) — Diagonalizes the path and compares the sine stack with uniform amplitudes. This tests the attainable fidelity and the spectral factor independently of the iterative coding bound.

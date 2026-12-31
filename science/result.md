@@ -97,3 +97,7 @@ The one-pair operation is [Bennett and Wiesner’s dense coding](https://doi.org
 [Universal entanglement embezzlement](https://arxiv.org/abs/2303.17749) considers families enabling approximate state transformations. [Heralded Entanglement Borrowing](https://github.com/GoGoKo699/Heralded-Entanglement-Borrowing) studies a pure oscillator catalyst with a success branch. Our stack is mixed, the initial local dimension is the cost, and the allowed communication itself must convey the message. Small one-use disturbance does not imply arbitrarily many exact uses on the returned state.
 
 [Overview](../README.md) · [Learning route](../learning/README.md) · [Check the examples](../verification/check.py)
+
+## Returning the correlations with a reference
+
+For exact k²-message dense coding at fixed k, the least worst-message infidelity to a purification of the catalyst is asymptotic to π²/log_k² D, attainable with a pure catalyst. See the [derivation and assumptions](purified-return.md).

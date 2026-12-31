@@ -85,3 +85,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 ## Returning a mixed catalyst after weak gates
 
 Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 3 and 6. Compare successive residual stocks as channels on entangled inputs. Use repetition to test how much entanglement can be generated before the return error accumulates. Then follow the [joint argument](../science/mixed-catalyst.md).
+
+## Returning the correlations with a reference
+
+Why does bounding the probability of decoding a long word also bound the norm of a power of a single coherent return operator?
+
+[Starting result](../science/result.md) · [Solution](../science/purified-return.md) · [Finite example](../verification/check_purified_return.py)
